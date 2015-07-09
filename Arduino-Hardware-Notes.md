@@ -9,3 +9,4 @@ On July 9th the following hardware was received at Fiore:
 ## Helpful links
 * [Assembling the SparkFun MegaShield](http://www.atomicsalad.com/archive/2010/02/07/tutorial_assembling_the_sparkfun_megashield.php)
 * [Sparkfun Arduino Shield](https://learn.sparkfun.com/tutorials/arduino-shields/installing-headers-assembly) -- Gives pictures and description of how to solder 
+* [NASA Soldering Videos](http://radiojove.gsfc.nasa.gov/telescope/soldering.htm) -- Watch these videos if you don't have experience soldering. 
