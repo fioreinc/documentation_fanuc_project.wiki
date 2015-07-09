@@ -1,3 +1,3 @@
 ## Diagram of wiring connector 
 
-[[diagram_wire_connections.pdf]]
+[[images/diagram_wire_connections.pdf]]
