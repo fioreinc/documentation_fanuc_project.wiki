@@ -6,6 +6,8 @@ On July 9th the following hardware was received at Fiore:
 * [Arduino Stackable Header Kit - R3](https://www.sparkfun.com/products/11417)
 * [SparkFun XBee Shield](https://www.sparkfun.com/products/12847)
 
+## XBee 
+* [XBee Arduino Shield Hookup](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
 ## Helpful links
 * [Assembling the SparkFun MegaShield](http://www.atomicsalad.com/archive/2010/02/07/tutorial_assembling_the_sparkfun_megashield.php)
 * [Sparkfun Arduino Shield](https://learn.sparkfun.com/tutorials/arduino-shields/installing-headers-assembly) -- Gives pictures and description of how to solder 
