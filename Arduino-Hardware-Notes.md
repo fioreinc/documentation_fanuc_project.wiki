@@ -1,0 +1,11 @@
+## Hardware
+On July 9th the following hardware was received at Fiore:
+*[Arduino Mega 2560 R3][https://www.sparkfun.com/products/11061]
+*[SparkFun MegaShield Kit][https://www.sparkfun.com/products/9346]
+*[XBee 1mW Trace Antenna - Series 1][https://www.sparkfun.com/products/11215]
+*[Arduino Stackable Header Kit - R3][https://www.sparkfun.com/products/11417]
+*[SparkFun XBee Shield][https://www.sparkfun.com/products/12847]
+
+## Helpful links
+*[Assembling the SparkFun MegaShield][http://www.atomicsalad.com/archive/2010/02/07/tutorial_assembling_the_sparkfun_megashield.php]
+*[Sparkfun Arduino Shield][https://learn.sparkfun.com/tutorials/arduino-shields/installing-headers-assembly] -- Gives pictures and description of how to solder 
