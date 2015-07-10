@@ -16,7 +16,7 @@ One of the easiest ways to see how wikis work is to click the edit button at the
 
 Wikis comes with a pages side bar. It simply sorts all the pages in alphabetical order. When naming new pages. The first word should describe the type of page. Right now we have Hardware, Links, and Setup. The next part of the title should describe the specifics of that page. In this way, we will group pages with a similar concept. 
 
-## Adding Images and Documents
+### Adding Images and Documents
 
 The git repository of this wiki holds images and documents that are linked to from this wiki. In order to add new files you must clone the [repository](https://github.com/fioreinc/documentation_fanuc_project.git) and add files like you would in any other git repository. 
 
