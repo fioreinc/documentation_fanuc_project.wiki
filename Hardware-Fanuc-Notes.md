@@ -5,3 +5,7 @@ We have the LR Mate 200iB 3L manufactured in 2003. Our software version is Handl
 ## Joint Limits
 
 The joint limits are specified in the pdf fanuc_joint_specs.pdf. You can find it in the [docs folder](https://github.com/fioreinc/documentation_fanuc_project/tree/master/docs).
+
+## End Effector Connector
+
+I always have a difficult time knowing what to call this connector. Basically, this is a 12 pin connector on the side of the arm near joint 5. This is meant to have some digital inputs and outputs that can be controlled through Karel. This is useful when you have sensors and actuators. There is a diagram of the connector in the [docs folder](https://github.com/fioreinc/documentation_fanuc_project/tree/master/docs) as "fanuc_signal_interface_connector.pdf"
