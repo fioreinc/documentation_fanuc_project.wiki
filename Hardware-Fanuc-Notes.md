@@ -4,4 +4,4 @@ We have the LR Mate 200iB 3L manufactured in 2003. Our software version is Handl
 
 ## Joint Limits
 
-The joint limits are specified in the pdf fanuc_joint_specs.pdf. You can find it in the [docs file](https://github.com/fioreinc/documentation_fanuc_project/tree/master/docs).
+The joint limits are specified in the pdf fanuc_joint_specs.pdf. You can find it in the [docs folder](https://github.com/fioreinc/documentation_fanuc_project/tree/master/docs).
