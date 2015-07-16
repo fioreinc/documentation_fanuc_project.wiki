@@ -2,9 +2,11 @@
 On July 9th the following hardware was received at Fiore:
 * [Arduino Mega 2560 R3](https://www.sparkfun.com/products/11061)
 * [SparkFun MegaShield Kit](https://www.sparkfun.com/products/9346)
-* [XBee 1mW Trace Antenna - Series 1](https://www.sparkfun.com/products/11215)
+* [XBee 1mW Trace Antenna - Series 1](https://www.sparkfun.com/products/11215) x 2
 * [Arduino Stackable Header Kit - R3](https://www.sparkfun.com/products/11417)
 * [SparkFun XBee Shield](https://www.sparkfun.com/products/12847)
+* [SparkFun XBee Explorer USB] (https://www.sparkfun.com/products/11812)
+* [SparkFun USB Mini-B Cable - 6 Foot](https://www.sparkfun.com/products/11301)
 
 ## XBee 
 * [XBee Arduino Shield Hookup](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
