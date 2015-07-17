@@ -8,6 +8,11 @@ As part of the package there are several client libraries. We are interested in 
 
 ## XBee
 
+### Python files
+
+Rosserial_xbee has two important files. setup_xbee.py and xbee_network.py. So important in fact that a description can be found on the [first page](http://wiki.ros.org/rosserial_xbee) of the rosserial_xbee ROS wiki. 
+
+### Network Setup (setup_xbee.py)
 Rosserial_xbee has [one good tutorial.](http://wiki.ros.org/rosserial_xbee/Tutorials/Example%20Network) Information below came from following that tutorial. 
 
 Rosserial has a script for setting up the XBee called setup_xbee.py. This script only changes some of the configuration. So if you use it, you may need to reset your xbee configuration to default before. Instructions on how to do that can be found [here.](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#troubleshooting)
