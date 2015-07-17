@@ -13,6 +13,28 @@ Check the [docs folder](https://github.com/fioreinc/documentation_fanuc_project/
 ## XBee 
 * [XBee Arduino Shield Hookup](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
 
+### XBee, XCTU, Ubuntu, and You
+
+The XBee's are wireless communicators that can be heavily configured. They are used often in wireless network research because of this fact. See [Configuring Networks](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#configuring-networks) to see some of the main variables that can be changed on the XBee. 
+
+In order to inspect and change the XBee's configuration. There is a Window's program named XCTU. XCTU can be run on Linux using Wine. Setting this up was a challenge. I mostly followed [this write up](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux).
+
+You can open XCTU by opening Ubuntu's Unity Dash. (with the super key) Then typing xctu. 
+
+### XBee Hardware and Configuration
+
+I found many resources covering XBee, Sparkfun made most of them. Here I will list them and say what I gained from each one.
+
+* [SparkFun's XBee Shield Hookup](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
+  * Good hardware overview of the shield. Including pictures with labels. 
+  * Description of the DLINE UART switch that is on the shield.
+  * Description of the LED indicators that are on the shield.
+  * Talking back and forth between an XBee on a USB dongle and an XBee on an Arduino shield.
+* [SparkFun's Exploring XBees and XCTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all)
+  * [Starting with X-CTU](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#starting-with-x-ctu) Information on how to add a radio (XBee) to XCTU. You will have to "Provide a port name manually" in this step. This is because XCTU is running on Wine. What name you provide is based on the symbolic links that were created. I created them using [this](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux).
+  * [Troubleshooting](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#troubleshooting)
+  * [Configuring Networks](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#configuring-networks) Describes how the XBee's network can be configured and what some of the major parameters mean.
+
 ## Helpful links
 * [Assembling the SparkFun MegaShield](http://www.atomicsalad.com/archive/2010/02/07/tutorial_assembling_the_sparkfun_megashield.php)
 * [Sparkfun Arduino Shield](https://learn.sparkfun.com/tutorials/arduino-shields/installing-headers-assembly) -- Gives pictures and description of how to solder 
