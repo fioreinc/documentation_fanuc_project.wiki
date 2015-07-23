@@ -2,7 +2,7 @@
 
 This explains how the components of the system are connected to the Arduino which then communicates with the PC. The system was designed to be easy to disassemble and then work on individual components. 
 
-![](https://github.com/fioreinc/documentation_fanuc_project/blob/master/images/system_wiring_diagram.png)
+![](https://github.com/fioreinc/documentation_fanuc_project/blob/master/images/diagram_hardware_complete_system.png)
 
 ### Connector 25 pin 
 
