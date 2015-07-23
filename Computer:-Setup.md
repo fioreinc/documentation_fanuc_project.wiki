@@ -6,4 +6,4 @@ There is a black HP envy tower sitting near the robot. It has a 2 SSDs. One of t
 
 ## ROS version
 
-As of July 2015 ROS Indigo is installed on the box. Check here for a list of [ROS distributions.](http://wiki.ros.org/Distributions). We followed the instructions [found here](http://wiki.ros.org/indigo/Installation/Ubuntu) for the install.
+As of July 2015 ROS Indigo is installed on the box. Check here for a list of [ROS distributions.](http://wiki.ros.org/Distributions) We followed the instructions [found here](http://wiki.ros.org/indigo/Installation/Ubuntu) for the install.
