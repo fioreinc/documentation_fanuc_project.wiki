@@ -6,6 +6,12 @@ This [overview](http://wiki.ros.org/rosserial/Overview) gives implementation det
 
 As part of the package there are several client libraries. We are interested in the [rosserial_arduino](http://wiki.ros.org/rosserial_arduino) library and the [rosserial_xbee](http://wiki.ros.org/rosserial_xbee) library. 
 
+## Installation 
+
+[This rosserial_arduino tutorial](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) covers installation of the rosserial library. When "Installing Binaries on the ROS workstation" you must also run `sudo apt-get install ros-indigo-rosserial-xbee`.
+
+Right now we went with "Installing from Source onto the ROS workstation" because of [this issue](https://github.com/ros-drivers/rosserial/issues/179). I fixed the issue with [this pull request](https://github.com/ros-drivers/rosserial/pull/190#issuecomment-124297660) but it will be awhile until the change is seen by the public binaries i.e. `sudo apt-get` will install the version without the issue.
+
 ## XBee
 
 ### Python files
