@@ -4,7 +4,7 @@
 
 This [overview](http://wiki.ros.org/rosserial/Overview) gives implementation details of the library.
 
-As part of the package there are several client libraries. We are interested in the [rosserial_arduino](http://wiki.ros.org/rosserial_arduino) library and the [rosserial_xbee](http://wiki.ros.org/rosserial_xbee) library. 
+As part of the package there are several client libraries. We are interested in the [rosserial_arduino](http://wiki.ros.org/rosserial_arduino) library and the [rosserial_xbee](http://wiki.ros.org/rosserial_xbee) library. (Written 7/24/15)
 
 ## Installation 
 
