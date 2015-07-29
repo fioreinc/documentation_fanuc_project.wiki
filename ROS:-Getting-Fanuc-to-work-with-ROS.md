@@ -5,3 +5,6 @@ ROS contains a group of packages that are grouped under the name [ROS Industrial
 ### Fanuc System Changes
 
 In order so that programs can be run in "Auto" mode. I had to change "Remote/Local setup" so that programs can be started by pressing the "Cycle Start" button on the controller. This was done by MENUS -> SYSTEM -> Config -> "36. Remote/Local setup" I changed the value from "Remote" to "Local"  
+
+I removed all passwords from the controller following the instructions on [this post.](http://www.robot-forum.com/robotforum/fanuc-robot-forum/were-to-find-reset-password-options/)
+
