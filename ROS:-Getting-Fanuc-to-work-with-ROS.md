@@ -1,0 +1,3 @@
+## Overview
+
+ROS contains a group of packages that are grouped under the name [ROS Industrial.](http://wiki.ros.org/Industrial) The goal of all of these packages is to allow ROS to work well with industrial robots. It is quite exciting. Companies have created [a Consortium](http://rosindustrial.org/ric-americas/) to continue supporting development of the code. You know they're serious because they have to make a financial commitment. [This YouTube video](https://www.youtube.com/watch?v=GoAS9bmlenA&feature=youtu.be) give a good broad overview of ROS Industrial. 
