@@ -1,0 +1,1 @@
+The voltage divider circuit that takes 24 volts from the side of the robotic arm and turns it into 12 volts for the arduino gets to about 180 degrees Fahrenheit. A bit to hot. Perhaps it would be best to replace it with an off the shelf component. 
