@@ -32,7 +32,7 @@ We varied the voltage from 0 until it clamped on the food scale. We then start t
 
 ## Experiments and Results
 
-First experiment was with Pc=80. This is the max the air compressor is set to output in the lab. We got gripping pressures of over 5,000 grams. 5,000 grams ~= 11 lbs. We performed tests with Po values of 15, 25, and 40. 
+First experiment was with Pc=80. This is the max the air compressor in the lab is set to output. We got gripping pressures of over 5,000 grams. 5,000 grams ~= 11 lbs. We performed tests with Po values of 15, 25, and 40. 
 
 ![](https://docs.google.com/spreadsheets/d/1TiJ1PdCGXhpo0xTtd59zXQDYEzAt_w317POeZmH7d50/pubchart?oid=333249927&format=image)
 
