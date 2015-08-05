@@ -4,7 +4,7 @@ The only information we have on the gripper is from the label. It reads "Robotic
 
 ## Introduction
 
-The gripper is made up of a piston that moves within a shaft based on the pressure differential on either side of the piston. The movement of the piston opens and closes the gripper. 
+The gripper is made up of a piston that moves within a cylinder based on the pressure differential on either side of the piston. The movement of the piston opens and closes the gripper. 
 
 The way our gripper is set up we set a pressure that opens the gripper called Po. Po is static and does not change. We then set a pressure to close the gripper called Pc. Pc is controlled by the pressure transducer and varies from 0 to the value of Pc. Po is always less than Pc.
 
