@@ -14,8 +14,9 @@ Basically, your robotics system (or any robotics system) can be broken down into
 
 In ROS world  these processes are called nodes and they are orchestrated by ROS. (this means they are configured, started, and controlled by a ROS command run in the terminal) ROS then allows these nodes to communicate to each other via topics. Each node can either publish or subscribe to a topic.
 
+### How code is organized 
 
-
+As ROS [describes it](http://wiki.ros.org/catkin/conceptual_overview) "A build system is responsible for generating 'targets' from raw source code that can be used by an end user. These targets may be in the form of libraries, executable programs, generated scripts, exported interfaces (e.g. C++ header files) or anything else that is not static code. In ROS terminology, source code is organized into 'packages' where each package typically consists of one or more targets when built."
 
 
 
