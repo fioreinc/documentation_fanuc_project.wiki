@@ -6,7 +6,7 @@ This project needs us all to contribute to this wiki. I know sometimes we procra
 
 Also if git is completely new to you, start by googling "intro to git." One good place to start is [here](https://help.github.com/articles/set-up-git/). If you are on a Mac or Linux git should already be installed and accessible in the terminal. 
 
-## How To Use
+### How To Use
 
 We have a [wiki page](https://github.com/fioreinc/documentation_fanuc_project/wiki/Links-Github) with some helpful links. Specifically please open and scan the [user documentation](https://help.github.com/categories/wiki/) before continuing. Below is some quick info about working with this wiki specifically. Some rules if you will.
 
