@@ -2,7 +2,7 @@
 
 Welcome to the Fanuc project wiki. This wiki has documentation on the Fanuc robotic arm that is being used by Fiore for intelligent prosthetic research. All robotic projects require well laid out documentation in order to deal with the vast complexity of the inner workings of the system. Here is that place for the Fanuc project. 
 
-This project needs us all to contribute to this wiki. I know sometimes we procrastinate the documentation part. However, I assure you this wiki will come to be a great tool the more you use it. Ok. I'm off my soap box. 
+This project needs us all to contribute to this wiki. I assure you this wiki will come to be a great tool the more you use it. 
 
 Also if git is completely new to you, start by googling "intro to git." One good place to start is [here](https://help.github.com/articles/set-up-git/). If you are on a Mac or Linux git should already be installed and accessible in the terminal. 
 
