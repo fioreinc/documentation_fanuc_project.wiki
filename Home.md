@@ -1,4 +1,4 @@
-## Overview
+## Introduction
 
 Welcome to the Fanuc project wiki. This wiki has documentation on the Fanuc robotic arm that is being used by Fiore for intelligent prosthetic research. All robotic projects require well laid out documentation in order to deal with the vast complexity of the inner workings of the system. Here is that place for the Fanuc project. 
 
