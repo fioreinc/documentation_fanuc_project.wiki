@@ -22,6 +22,10 @@ There is a particular way to lay out your folder structure for a package you are
 
 ## Where to go next
 
-In order to really understand ROS you must work with it. Luckily, ROS has created [a great set of well-documented tutorials.](http://wiki.ros.org/ROS/Tutorials). Start there. **Note:** You do not need to do the first tutorial "Installing and Configuring Your ROS Environment" because ROS is already installed, but read through it.  
+In order to really understand ROS you must work with it. Luckily, ROS has created [a great set of well-documented tutorials.](http://wiki.ros.org/ROS/Tutorials). Start there. 
+
+**Note:** You do not need to do the first tutorial "Installing and Configuring Your ROS Environment" because ROS is already installed, but read through it.  
+
+**Note:** It will take at least a couple days to go through the tutorials. It is well worth it and necessary for working with this project. 
 
 
