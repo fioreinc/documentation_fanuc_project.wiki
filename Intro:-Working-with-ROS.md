@@ -16,7 +16,7 @@ In ROS world  these processes are called nodes and they are orchestrated by ROS.
 
 ### How code is organized 
 
-As ROS [describes it:](http://wiki.ros.org/catkin/conceptual_overview) "A build system is responsible for generating 'targets' from raw source code that can be used by an end user. These targets may be in the form of libraries, executable programs, generated scripts, exported interfaces (e.g. C++ header files) or anything else that is not static code. In ROS terminology, source code is organized into 'packages' where each package typically consists of one or more targets when built."
+As ROS [describes it:](http://wiki.ros.org/catkin/conceptual_overview) "A build system is responsible for generating 'targets' from raw source code that can be used by an end user. These targets may be in the form of libraries, executable programs, generated scripts, exported interfaces (e.g. C++ header files) or anything else that is not static code. In ROS terminology, source code is organized into ['packages'](http://wiki.ros.org/Packages) where each package typically consists of one or more targets when built."
 
 There is a particular way to lay out your folder structure for a package you are working on. More information on that can be [found here.](http://wiki.ros.org/catkin/workspaces) 
 
