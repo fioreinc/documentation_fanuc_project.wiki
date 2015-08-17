@@ -4,7 +4,7 @@ The Robotic Operating System (ROS) is a framework for collaborative robotics sof
 
 ROS was born out of a growing problem in the robotics community. As new algorithms were being developed, it became increasingly difficult to repeat results. Robotics is inherently challenging because it involves both hardware and software configuration. Also, researchers may choose to implement their algorithms in different languages. In order to deal with the varied landscape of robotics development, it became clear that a unified way to deploy applications was necessary. Not only that, the deployment method must allow different components of the application to be written in different languages and be able to talk with each other. 
 
-More details of the [core components of ROS.](http://www.ros.org/core-components/)
+More details of the [core components of ROS.](http://www.ros.org/core-components/) This is a great place to start in order to get your bearings on the capabilities of ROS. 
 
 ### What ROS means in implementation
 
