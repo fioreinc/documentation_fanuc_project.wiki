@@ -12,3 +12,7 @@ Now read the description of [workspaces.](http://wiki.ros.org/catkin/workspaces)
 
 We installed catkin tools for introspection and some manipulation of a catkin workspace. Check out the 
 [catkin cheat sheet](http://catkin-tools.readthedocs.org/en/latest/cheat_sheet.html)
+
+### Rospy
+
+[Rospy](http://wiki.ros.org/rospy) is the means by which we can write python scripts that quickly interface with ROS Topics, Services, and Parameters. Check the [overview](http://wiki.ros.org/rospy/Overview) and [code documentation](http://docs.ros.org/api/rospy/html/rospy-module.html) for more information.
