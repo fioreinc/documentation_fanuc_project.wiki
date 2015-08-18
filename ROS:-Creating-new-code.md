@@ -16,3 +16,5 @@ We installed catkin tools for introspection and some manipulation of a catkin wo
 ### Rospy
 
 [Rospy](http://wiki.ros.org/rospy) is the means by which we can write python scripts that quickly interface with ROS Topics, Services, and Parameters. Check the [overview](http://wiki.ros.org/rospy/Overview) and [code documentation](http://docs.ros.org/api/rospy/html/rospy-module.html) for more information.
+
+ROS has a [style guide](http://wiki.ros.org/PyStyleGuide) for Python code.
