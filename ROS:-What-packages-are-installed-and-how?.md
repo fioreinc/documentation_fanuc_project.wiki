@@ -1,3 +1,6 @@
+## Intro
+
+It is important to keep track of all the ROS packages and components that are installed and how they were installed. This wiki page is for that purpose. 
 
 ### Catkin tools
 
