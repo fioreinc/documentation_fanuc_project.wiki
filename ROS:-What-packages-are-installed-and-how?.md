@@ -1,0 +1,12 @@
+
+### Catkin tools
+
+Developers [got frustrated](http://www.ros.org/news/2015/03/new-toolchain-for-building-catkin-packages-catkin-tools.html) while working with catkin (the build tool of ROS) and so they created [catkin tools](https://github.com/catkin/catkin_tools). The documentation can be found [here.](http://catkin-tools.readthedocs.org/en/latest/index.html) Catkin tools were installed on our box using `apt-get`.
+
+### Fanuc packages 
+
+The ROS Fanuc package installation instructions can be [found here.](http://wiki.ros.org/fanuc_experimental)
+
+### rosserial 
+
+The rosserial package installation instructions can be [found here.](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
