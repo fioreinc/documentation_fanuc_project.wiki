@@ -28,4 +28,7 @@ In order to really understand ROS you must work with it. Luckily, ROS has create
 
 **Note:** It will take at least a couple days to go through the tutorials. It is well worth it and necessary for working with this project. 
 
+# ROS Cheat Sheet
+
+![](https://docs.google.com/drawings/d/1k1ac8MmL_ElYqRQh7M09lasaZnFQPsurFvI5Hcyfp5w/pub?w=1064&h=2408)
 
