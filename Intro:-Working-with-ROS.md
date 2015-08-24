@@ -30,6 +30,4 @@ In order to really understand ROS you must work with it. Luckily, ROS has create
 
 # ROS Cheat Sheet
 
-[link to image from Google Drive](https://docs.google.com/drawings/d/1k1ac8MmL_ElYqRQh7M09lasaZnFQPsurFvI5Hcyfp5w/pub?w=1597&h=3611)
-
-[original source](https://github.com/ros/cheatsheet/releases)
+[pdf source](https://github.com/ros/cheatsheet/releases)
