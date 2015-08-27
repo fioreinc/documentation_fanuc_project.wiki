@@ -21,7 +21,9 @@ One method to create an accurate grip measurement would be to utilize a load cel
 
 ### Github account
 
-Fioreinc is currently setup as a user account however it should be setup as an organization account. Instructions on how to do that can be found ## TODO
+Fioreinc is currently setup as a user account however it should be setup as an organization account. Instructions on how to do that can be found 
+
+## TODO
 
 ### Github account
 
