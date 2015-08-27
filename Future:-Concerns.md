@@ -9,3 +9,12 @@ Fioreinc is currently setup as a user account however it should be setup as an o
 ### MOSFET 
 
 By following [this tutorial](http://bildr.org/2012/03/rfp30n06le-arduino/) I was able to get the MOSFET to behave as a switch. [Our MOSFET](http://cdn.sparkfun.com/datasheets/Components/General/FQP30N06L.pdf) is supposed to have fast switching. With that the PWM signal from the Arduino should be creating the same PWM on the output of the circuit. Thus capable of states other than on or off. We made need a MOSFET driver.  
+
+### Grip measurement system
+
+There should be a method for data acquisition of the force at which our gripper grips. This is for a couple of reasons: 
+* For the creation of a controller for any type of gripper that we have as an end effector on our system. In order to design a controller using control theory we need the input to the system and the output. In this case, the output is the force that our gripper grips with. In order to accurately measure this we need a grip measurement system capable of accurately measuring the grip strength.
+* Our force sensors in the finger tips are known to drift, have hysteresis, and need calibration. In order to achieve we need an accurate ground truth and ideally an automated method to create calibration parameters for each sensor. This would be useful so that the procedure can be easily repeated. A repeatable procedure is a procedure that will be used. 
+
+One method to create an accurate grip measurement would be to utilize a load cell such as   
+[this.](https://www.sparkfun.com/products/13329) We would then need to design a fixture such as the one that can be seen [here.](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide#load-cell-set-up) Tutorials exist online [(here)](https://learn.sparkfun.com/tutorials/load-cell-amplifier-hx711-breakout-hookup-guide#arduino-code) that demonstrate how to hook up such a system to an Arduino. The Arduino can then interface to ROS using [rosserial_arduino.](http://wiki.ros.org/rosserial_arduino)
