@@ -10,10 +10,14 @@ Developers [got frustrated](http://www.ros.org/news/2015/03/new-toolchain-for-bu
 
 The following packages are not installed in the default location of `/opt/ros/indigo/' but in our catkin workspace located at `/home/fiore_intern/ros/catkin_workspace/`
 
-### Fanuc packages 
+### ros_industrial 
 
 The ROS Fanuc package installation instructions can be [found here.](http://wiki.ros.org/fanuc_experimental)
 
 ### rosserial 
 
 The rosserial package installation instructions can be [found here.](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup)
+
+### fiore_gripper
+
+This package is our custom code for the gripper. The repository can be found [here.](https://github.com/fioreinc/fiore_gripper)
