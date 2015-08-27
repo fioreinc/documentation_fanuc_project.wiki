@@ -13,7 +13,7 @@ By following [this tutorial](http://bildr.org/2012/03/rfp30n06le-arduino/) I was
 ### Grip measurement system
 
 There should be a method for data acquisition of the force at which our gripper grips. This is for a couple of reasons: 
-* For the creation of a controller for any type of gripper that we have as an end effector on our system. In order to design a controller using control theory we need the input to the system and the output. In this case, the output is the force that our gripper grips with. In order to accurately measure this we need a grip measurement system capable of accurately measuring the grip strength.
+* For the creation of a controller of any type of gripper that we have as an end effector on our system. In order to design a controller using control theory we need the input to the system and the output. In this case, the output is the force that our gripper grips with. In order to accurately measure this we need a grip measurement system capable of accurately measuring the grip strength.
 * Our force sensors in the finger tips are known to drift, have hysteresis, and need calibration. In order to achieve we need an accurate ground truth and ideally an automated method to create calibration parameters for each sensor. This would be useful so that the procedure can be easily repeated. A repeatable procedure is a procedure that will be used. 
 
 One method to create an accurate grip measurement would be to utilize a load cell such as   
