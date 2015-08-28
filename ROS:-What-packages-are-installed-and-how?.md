@@ -2,6 +2,8 @@
 
 It is important to keep track of all the ROS packages and components that are installed and how they were installed. This wiki page is for that purpose. 
 
+Check out your `~/.zshrc/` To see what ROS setup files are being sourced. 
+
 ## Catkin tools
 
 Developers [got frustrated](http://www.ros.org/news/2015/03/new-toolchain-for-building-catkin-packages-catkin-tools.html) while working with catkin (the build tool of ROS) and so they created [catkin tools](https://github.com/catkin/catkin_tools). The documentation can be found [here.](http://catkin-tools.readthedocs.org/en/latest/index.html) Catkin tools were installed on our box using `apt-get`.
