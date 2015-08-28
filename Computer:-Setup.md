@@ -10,6 +10,6 @@ As of July 2015 ROS Indigo is installed on the box. Check here for a list of [RO
 
 ## Command line and Vim
 
-The command line and vim are setup with my own custom configuration files that can be found in `~\HomeConfig\`. If you wish to remove these configurations you can remove the HomeConfig folder and then change your `~/.zshrc`
+The command line and vim are setup with my own custom configuration files that can be found in `~/HomeConfig/`. If you wish to remove these configurations you can remove the HomeConfig folder and then change your `~/.zshrc`
 
 
