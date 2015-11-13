@@ -8,3 +8,7 @@ In order so that programs can be run in "Auto" mode. I had to change "Remote/Loc
 
 I removed all passwords from the controller following the instructions on [this post.](http://www.robot-forum.com/robotforum/fanuc-robot-forum/were-to-find-reset-password-options/)
 
+### ROS and Fanuc
+
+[Google forum thread where I got direct help from the guy that wrote the ROS fanuc code.](https://groups.google.com/forum/#!topic/swri-ros-pkg-dev/G3otem2qXFY)
+
