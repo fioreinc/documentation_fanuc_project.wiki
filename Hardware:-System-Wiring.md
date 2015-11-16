@@ -1,5 +1,11 @@
 ## Diagram of Entire System
 
+### Overview of Communication Channels
+
+This diagram gives a conceptual overview that explains how all the different components communicate. You can think of the Arduino as a middleman that facilitates communication between the Dextrus Hand and the PC. This makes it so we don't have to deal with the challenge of dragging lots of wires all the way from the hand (along the Fanuc) to the PC. Rather, we can connect them to the Arduino which is located next to the hand. The Arduino communicates to the PC wirelessly via the Xbee.
+
+![](https://docs.google.com/drawings/d/1xs14WGbnCxka2u94CBPFDEfXFoOe2WqEKHU7_EGWHf4/pub?w=1440&h=1080)
+
 This explains how the components of the system are connected to the Arduino which then communicates with the PC. The system was designed to be easy to disassemble and then work on individual components. 
 
 ![](https://docs.google.com/drawings/d/1ldNGXI3eF4SNvDg-ptdTFdPHmCl9WWkrpmJtWNOusAs/pub?w=1051&h=1921)
@@ -29,4 +35,3 @@ A 12 pin 90 degree connector was purchased so that the Arduino could be powered 
 The 12 pin on the side of the robotic arm provides 24v we had to step that down to 12v for the Arduino. So there is a gray plastic box on the side of the robotic arm containing a voltage divider to do this. A diagram of the circuit is provided below:
 
 ![](https://github.com/fioreinc/documentation_fanuc_project/blob/master/images/diagram_voltage_divider.png)
-
