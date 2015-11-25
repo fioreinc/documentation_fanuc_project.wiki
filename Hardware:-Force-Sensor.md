@@ -1,6 +1,7 @@
 ## Overview
 
 We have the FlexiForce force sensor. The [Sparkfun page](https://www.sparkfun.com/products/8685) for the sensor has a list of great references. 
+[Quick Start Guide](https://www.sparkfun.com/products/8685)  
 
 ## Circuit Choice
 
