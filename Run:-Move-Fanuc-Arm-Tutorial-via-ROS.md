@@ -6,7 +6,7 @@
 6. On computer, run roscore in one terminal instance
 7. On computer, run 
 
-`roslaunch fanuc_lrmate200ib3l_moveit_config moveit_planning_execution.launch sim:=false robot_ip:=192.128.100.150
+`roslaunch fanuc_lrmate200ib3l_moveit_config moveit_planning_execution.launch sim:=false robot_ip:=192.128.100.150`
 
 8. This opens up moveit.rviz, a graphical program
 
