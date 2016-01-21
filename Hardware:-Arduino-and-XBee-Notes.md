@@ -18,7 +18,7 @@ The XBee's are wireless communicators that can be heavily configured. They are u
 
 In order to inspect and change the XBee's configuration. There is a Window's program named XCTU. ~~XCTU can be run on Linux using Wine. Setting this up was a challenge. I mostly followed [this write up](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux).~~ As of Jan. 21, 2015, there is also a Linux version of XCTU. This comes as a .run file, which is basically a Linux installer. The installer has been run with the install location: /home/fiore_intern/utils/digi/
 
-You can open XCTU by opening Ubuntu's Unity Dash. (with the super key) Then typing xctu. 
+You can open XCTU by navigating to /home/fiore_intern/utils/digi/XCTU-NG/ and double-clicking on "app"
 
 ### XBee Hardware and Configuration
 
