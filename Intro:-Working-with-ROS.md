@@ -22,7 +22,7 @@ There is a particular way to lay out your folder structure for a package you are
 
 ## Where to go next
 
-In order to really understand ROS you must work with it. Luckily, ROS has created [a great set of well-documented tutorials.](http://wiki.ros.org/ROS/Tutorials). Start there. 
+In order to really understand ROS you must work with it. Luckily, ROS has created [a great set of well-documented tutorials.](http://wiki.ros.org/ROS/Tutorials). Start there. It would also be good to start familiarizing yourself with Arduino and using it for controls, as you will soon learn this will be a node in your ROS program along with any other hardware components. I have found that working with the components(Arduino,XBee,Fanuc) and building up to ROS has served best.
 
 **Note:** You do not need to do the first tutorial "Installing and Configuring Your ROS Environment" because ROS is already installed, but read through it.  
 
