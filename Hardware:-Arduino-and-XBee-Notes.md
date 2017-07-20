@@ -10,11 +10,11 @@ On July 9th the following hardware was received at Fiore:
 
 Check the [docs folder](https://github.com/fioreinc/documentation_fanuc_project/tree/master/docs) for an email "email_arduino_and_wireless_serial_communication.pdf" which is between SparkFun and I specking out the parts.  
 
-##Arduino
+## Arduino
 
 An Arduino is an open-source microcontroller development board. In plain English, you can use the Arduino to read sensors and control things like motors and lights. This allows you to upload programs to this board which can then interact with things in the real world. With this, you can make devices which respond and react to the world at large.
 
-###Robotic Hand
+### Robotic Hand
 
 To begin control of the robotic hand, you should first know that we have already created programs for certain uses. Please locate and view the test video here:fiore_intern/Home/Videos/Short_Video_Test
 
