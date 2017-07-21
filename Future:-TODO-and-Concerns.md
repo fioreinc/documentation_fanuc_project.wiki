@@ -22,3 +22,7 @@ One method to create an accurate grip measurement would be to utilize a load cel
 ### Github account
 
 Fioreinc is currently setup as a user account however it should be setup as an organization account. Instructions on how to do that can be found [here.](https://help.github.com/articles/converting-a-user-into-an-organization/) The reason this has not been done is because a separate user account has to be an owner of the organization account. So this should be done when there will always be a Fiore developer that can be an owner of the fioreinc organization account. [here.](https://help.github.com/articles/converting-a-user-into-an-organization/) The reason this has not been done is because a separate user account has to be an owner of the organization account. So this should be done when there will always be a Fiore developer that can be an owner of the fioreinc organization account. 
+
+### Robotic Hand
+
+Fiore currently has a functioning hand that can have preset grip capabilities. The goal from this point on would be to integrate touch-response while gripping. This can be accomplished through the files in motor_code: fiore-intern/Home/arduino-sketches/motor_code
