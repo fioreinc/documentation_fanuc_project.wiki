@@ -10,3 +10,7 @@ Also if git is completely new to you, start by googling "intro to git." One good
 
 In order to get a footing on the tools we are using for this project please go through and read all wiki pages starting with `Intro:` They can be seen on the side bar to the right. It would then be best to read Hardware and then ROS to finish.
 
+Once you're ready to start coding and checking files, you must first start the lab computer on Linux. Shut down the PC. Then turn the PC back on and hold the F12 button for about 15 seconds, let the computer run and it will start up Linux.
+
+To return to Windows, shut the computer off, and back on without holding the F12 Key.
+
