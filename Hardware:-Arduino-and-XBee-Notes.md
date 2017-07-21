@@ -18,7 +18,7 @@ An Arduino is an open-source microcontroller development board. In plain English
 
 To begin control of the robotic hand, you should first know that we have already created programs for certain uses. Please locate and view the test video here:fiore_intern/Home/Videos/Short_Video_Test
 
-{}(https://drive.google.com/file/d/0B5vzZjs3rD8VcXN3cFBIcXMyeW8/view?usp=sharing)
+![](https://drive.google.com/file/d/0B5vzZjs3rD8VcXN3cFBIcXMyeW8/view?usp=sharing)
 
 The robotic hand wiring set up video can be found here: fiore_intern/Home/Videos/Robotic Hand Wiring SetUp
 The robotic hand run tutorial can be found here: fiore_intern/Home/Videos/Robotic Hand Run
