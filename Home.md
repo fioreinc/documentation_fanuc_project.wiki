@@ -8,5 +8,5 @@ Also if git is completely new to you, start by googling "intro to git." One good
 
 ### Where to start
 
-In order to get a footing on the tools we are using for this project please go through and read all wiki pages starting with `Intro:` They can be seen on the side bar to the right. 
+In order to get a footing on the tools we are using for this project please go through and read all wiki pages starting with `Intro:` They can be seen on the side bar to the right. It would then be best to read Hardware and then ROS to finish.
 
