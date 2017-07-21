@@ -18,18 +18,13 @@ An Arduino is an open-source microcontroller development board. In plain English
 
 To begin control of the robotic hand, you should first know that we have already created programs for certain uses. Please locate and view the test video here:fiore_intern/Home/Videos/Short_Video_Test
 
+{}(https://drive.google.com/file/d/0B5vzZjs3rD8VcXN3cFBIcXMyeW8/view?usp=sharing)
+
 The robotic hand wiring set up video can be found here: fiore_intern/Home/Videos/Robotic Hand Wiring SetUp
 The robotic hand run tutorial can be found here: fiore_intern/Home/Videos/Robotic Hand Run
 Code located here: fiore_intern/Home/arduino-sketches/motor_code
 
-After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows:
--openclose
--reset
--downThumb
--downIndex
--downMiddle
--downRing
--downPinky
+After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows: openclose, reset, downThumb, downIndex, downMiddle, downRing, downPinky.
 
 
 
