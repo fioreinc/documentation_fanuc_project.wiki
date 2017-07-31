@@ -42,4 +42,6 @@ You can find robo_arm_without_hand or robo_arm_with_hand
 Or utilizing our current 3D CAD model of the robotic arm with/without the hand can be found here:
 http://wiki.ros.org/sw_urdf_exporter
 
+The most recent SW2URDF exporter can be downloaded here: https://groups.google.com/forum/?fromgroups#!topic/ros-sig-solidworks/vmFqDTTHfXE
+
 in conjunction with Fanuc: Hardware notes
