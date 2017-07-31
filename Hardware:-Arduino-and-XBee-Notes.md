@@ -34,13 +34,16 @@ After properly wiring the Arduino to the hand and locating the code, run motor_c
 
 The XBee's are wireless communicators that can be heavily configured. They are used often in wireless network research because of this fact. See [Configuring Networks](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu/all#configuring-networks) to see some of the main variables that can be changed on the XBee. 
 
-In order to inspect and change the XBee's configuration. There is a Window's program named XCTU. ~~XCTU can be run on Linux using Wine. Setting this up was a challenge. I mostly followed [this write up](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux).~~ As of Jan. 21, 2015, there is also a Linux version of XCTU. This comes as a .run file, which is basically a Linux installer. The installer has been run with the install location: /home/fiore_intern/utils/digi/
+In order to inspect and change the XBee's configuration. There is a Window's program named XCTU. As of Jan. 21, 2015, there is also a Linux version of XCTU.
 
 You can open XCTU by navigating to /home/fiore_intern/utils/digi/XCTU-NG/ and double-clicking on "app"
+
 
 ### XBee Hardware and Configuration
 
 I found many resources covering XBee, Sparkfun made most of them. Here I will list them and say what I gained from each one.
+
+*Setting this up was a challenge. I mostly followed [this write up](https://github.com/TauLabs/TauLabs/wiki/Xbee-Programming-on-Linux).
 
 * [SparkFun's XBee Shield Hookup](https://learn.sparkfun.com/tutorials/xbee-shield-hookup-guide)
   * Good hardware overview of the shield. Including pictures with labels. 
