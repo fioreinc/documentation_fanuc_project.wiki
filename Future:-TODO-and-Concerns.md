@@ -30,4 +30,9 @@ Fiore currently has a functioning hand that can have preset grip capabilities. T
 
 #### Simulation
 
-Fiore has Gazebo Robot Simulator installed onto the Ubuntu SSD, which can be used to simulate control environments for the robotic arm in combination with a robotic hand. This saves time and money for the company and yourself. We currently have the robotic arm without a hand simulated, although not linked. To see this example, open terminal and enter `gazebo`, give the simulator time to start up and navigate to the insert tab, select the `robo_arm_without_hand`, then click anywhere in the simulator to generate the model.
+Fiore has Gazebo Robot Simulator installed onto the Ubuntu SSD, which can be used to simulate control environments for the robotic arm in combination with a robotic hand. This saves time and money for the company and yourself. We currently have the robotic arm without a hand simulated, not linked, not limited. 
+To see this example, open terminal and enter `gazebo`, give the simulator time to start up and navigate to the insert tab, select the `robo_arm_without_hand`, then click anywhere in the simulator to generate the model.
+
+A possible solution to this may be found on http://wiki.ros.org/Industrial/Tutorials/Create%20a%20URDF%20for%20an%20Industrial%20Robot
+
+in conjunction with Fanuc: Hardware notes
