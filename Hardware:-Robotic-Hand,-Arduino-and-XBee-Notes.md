@@ -28,22 +28,22 @@ The robotic hand wiring set up video can be found here: fiore_intern/Home/Videos
 The robotic hand run tutorial can be found here: fiore_intern/Home/Videos/Robotic Hand Run
 Code located here: fiore_intern/Home/arduino-sketches/motor_code
 
-After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows: 
-openclose - Close all digits of the hand 80%, then open again.
-reset - Reset the position of all motors to 0. This command can be used to halt the execution of other commands.
-gripCoke - Grip 12oz Coke can with predetermined threshold for sensors.
-gripFullTea - Grip 23oz tea can " "
-gripEmptyTea - Grip empty tea can " "
-gripWater - Grip empty plastic water bottle " "
-gripEraser - Grip whiteboard eraser " "
-gripThermos - Grip Fiore Industries coffee thermos " "
-gripFullWater- Grip full 16oz water bottle " "
-downPinky - Close pinky.
-downRing - Close ring finger.
-downMiddle - Close middle finger.
-downIndex - Close index finger.
-downThumb - Close thumb.
-lobo - Make lobo hand sign.
+**After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows: **
+* openclose - Close all digits of the hand 80%, then open again.
+* reset - Reset the position of all motors to 0. This command can be used to halt the execution of other commands.
+* gripCoke - Grip 12oz Coke can with predetermined threshold for sensors.
+* gripFullTea - Grip 23oz tea can " "
+* gripEmptyTea - Grip empty tea can " "
+* gripWater - Grip empty plastic water bottle " "
+* gripEraser - Grip whiteboard eraser " "
+* gripThermos - Grip Fiore Industries coffee thermos " "
+* gripFullWater- Grip full 16oz water bottle " "
+* downPinky - Close pinky.
+* downRing - Close ring finger.
+* downMiddle - Close middle finger.
+* downIndex - Close index finger.
+* downThumb - Close thumb.
+* lobo - Make lobo hand sign.
 
 #### Data Acquisition and Analysis - Python Plot
 
