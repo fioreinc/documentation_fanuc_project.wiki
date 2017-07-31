@@ -18,7 +18,11 @@ An Arduino is an open-source microcontroller development board. In plain English
 
 To begin control of the robotic hand, you should first know that we have already created programs for certain uses. Please locate and view the test video here:fiore_intern/Home/Videos/Short_Video_Test
 
+Open motor_code.ino within Arduino IDE, and upload to Arduino MEGA microcontroller. Ensure that under the "Tools" toolbar you have selected the correct Board and Port for your microcontroller. Once uploaded, open the Serial Monitor and turn on the power to the motors. The Serial Monitor accepts user input and allows you to send several commands to control the robotic hand. Once a command has been entered the hand will act accordingly, and time and sensor data will be outputted to the serial monitor.
+
 ![](https://drive.google.com/file/d/0B5vzZjs3rD8VcXN3cFBIcXMyeW8/view?usp=sharing)
+
+#### Tutorial Videos
 
 The robotic hand wiring set up video can be found here: fiore_intern/Home/Videos/Robotic Hand Wiring SetUp
 The robotic hand run tutorial can be found here: fiore_intern/Home/Videos/Robotic Hand Run
