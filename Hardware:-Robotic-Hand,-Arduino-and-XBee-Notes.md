@@ -20,7 +20,7 @@ To begin control of the robotic hand, you should first know that we have already
 
 Open `motor_code.ino` within Arduino IDE, and upload to Arduino MEGA microcontroller. Ensure that under the "Tools" toolbar you have selected the correct Board and Port for your microcontroller. Once uploaded, open the Serial Monitor and turn on the power to the motors. The Serial Monitor accepts user input and allows you to send several commands to control the robotic hand. Once a command has been entered the hand will act accordingly, and time and sensor data will be outputted to the serial monitor.
 
-![](documentation_fanuc_project/images/Robotic_Hand_Wiring_Diagram.PNG)
+documentation_fanuc_project/images/Robotic_Hand_Wiring_Diagram.PNG
 
 #### Tutorial Videos
 
