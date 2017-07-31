@@ -36,6 +36,9 @@ To see this example, open terminal and enter `gazebo`, give the simulator time t
 A possible solution if you want to start from scratch may be found here:
 http://wiki.ros.org/Industrial/Tutorials/Create%20a%20URDF%20for%20an%20Industrial%20Robot
 
+The 3D CAD files are located here: P:\EMPLOYEES\INTERNS\D - Intelligent Prosthetics Program\SolidWorks\Robot arm
+You can find robo_arm_without_hand or robo_arm_with_hand
+
 Or utilizing our current 3D CAD model of the robotic arm with/without the hand can be found here:
 http://wiki.ros.org/sw_urdf_exporter
 
