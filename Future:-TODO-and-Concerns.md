@@ -25,4 +25,9 @@ Fioreinc is currently setup as a user account however it should be setup as an o
 
 ### Robotic Hand
 
+#### Control
 Fiore currently has a functioning hand that can have preset grip capabilities. The goal from this point on would be to integrate touch-response while gripping. This can be accomplished through the files in motor_code: fiore-intern/Home/arduino-sketches/motor_code
+
+#### Simulation
+
+Fiore has Gazebo Robot Simulator installed onto the Ubuntu SSD, which can be used to simulate control environments for the robotic arm in combination with a robotic hand. This saves time and money for the company and yourself. We currently have the robotic arm without a hand simulated, although not linked. To see this example, open terminal and enter "gazebo".
