@@ -28,7 +28,7 @@ The robotic hand wiring set up video can be found here: fiore_intern/Home/Videos
 The robotic hand run tutorial can be found here: fiore_intern/Home/Videos/Robotic Hand Run
 Code located here: fiore_intern/Home/arduino-sketches/motor_code
 
-** After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows: **
+After properly wiring the Arduino to the hand and locating the code, run motor_code in an arduino sketch and open the serial monitor. As of July 20,2017 the coded grip commands are as follows:
 * openclose - Close all digits of the hand 80%, then open again.
 * reset - Reset the position of all motors to 0. This command can be used to halt the execution of other commands.
 * gripCoke - Grip 12oz Coke can with predetermined threshold for sensors.
@@ -49,7 +49,7 @@ Code located here: fiore_intern/Home/arduino-sketches/motor_code
 
 python_plot.py is a Python script to analyze data acquired from an array of pressure sensors on the robotic hand.
 
-The Arduino Sketch motor_code.ino outputs the time elapsed (in milliseconds) and the voltage readings from each pressure sensor to the serial monitor. This data can then be exported to a text file for plotting with Python.
+The Arduino Sketch `motor_code.ino` outputs the time elapsed (in milliseconds) and the voltage readings from each pressure sensor to the serial monitor. This data can then be exported to a text file for plotting with Python.
 
 The data in the output text file is formatted line by line as follows: <time>, <thumb sensor>, <index sensor>, <middle finger sensor>, <ring finger sensor>, <pinky sensor> This python program opens a specified text file, parses the values in an organized manner, and plots them with Matplotlib's Pyplot.
 
