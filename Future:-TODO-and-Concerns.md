@@ -26,7 +26,7 @@ Fioreinc is currently setup as a user account however it should be setup as an o
 ### Robotic Hand
 
 #### Control
-Fiore currently has a functioning hand that can have preset grip capabilities. The goal from this point on would be to integrate touch-response while gripping. This can be accomplished through the files in motor_code: fiore-intern/Home/arduino-sketches/motor_code
+Fiore currently has a functioning hand that can have preset grip capabilities. The goal from this point on would be to integrate touch-response while gripping. This can be accomplished by adding code to the files in motor_code: fiore-intern/Home/arduino-sketches/motor_code where the system will stop after sensing a certain force value through the FlexiForce Sensors.
 
 #### Simulation
 
