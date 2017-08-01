@@ -6,7 +6,7 @@ Projects will always have future concerns that can't be addressed right now for 
 
 ### MOSFET 
 
-By following [this tutorial](http://bildr.org/2012/03/rfp30n06le-arduino/) I was able to get the MOSFET to behave as a switch. [Our MOSFET](http://cdn.sparkfun.com/datasheets/Components/General/FQP30N06L.pdf) is supposed to have fast switching. With that the PWM signal from the Arduino should be creating the same PWM on the output of the circuit. Thus capable of states other than on or off. We made need a MOSFET driver.  
+By following [this tutorial](http://bildr.org/2012/03/rfp30n06le-arduino/) I was able to get the MOSFET to behave as a switch. [Our MOSFET](http://cdn.sparkfun.com/datasheets/Components/General/FQP30N06L.pdf) is supposed to have fast switching. With that the PWM signal from the Arduino should be creating the same PWM on the output of the circuit. Thus capable of states other than on or off. We may need a MOSFET driver.  
 
 ### Grip measurement system
 
